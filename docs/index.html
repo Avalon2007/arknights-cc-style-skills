@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="zhuoran">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CC/ARCHIVE — 危机合约 PV 四季文字风格 Skill</title>
+<meta name="description" content="明日方舟危机合约 #1–#4 宣传 PV 的视觉与逐帧文字动效拆解，做成四个可直接交给 AI Agent 使用的 Skill。">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050505'/%3E%3Crect x='8' y='8' width='16' height='16' fill='%23CE080A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&family=Jost:wght@300;400;500;600;700;800&family=League+Gothic&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@300;400;700;900&family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar" id="top">
+  <a class="brand" href="#hero" aria-label="回到顶部">
+    <span class="brand-mark">CC<span class="slash">/</span>ARCHIVE</span>
+    <span class="brand-sub">危机合约 PV 风格档案</span>
+  </a>
+  <nav class="topnav" aria-label="章节导航">
+    <a href="#zhuoran" data-nav="zhuoran"><i>01</i>浊燃</a>
+    <a href="#chaoxi" data-nav="chaoxi"><i>02</i>潮曦</a>
+    <a href="#jingzui" data-nav="jingzui"><i>03</i>净罪</a>
+    <a href="#huguang" data-nav="huguang"><i>04</i>弧光</a>
+    <a href="#compare"><i>↕</i>对照</a>
+    <a href="#install"><i>↓</i>安装</a>
+    <a class="nav-ext" href="https://github.com/Avalon2007/arknights-cc-style-skills" target="_blank" rel="noopener"><i>↗</i>GitHub</a>
+  </nav>
+</header>
+
+<!-- ============================== HERO ============================== -->
+<section class="hero" id="hero">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="sq"></span>CONTINGENCY CONTRACT · PV STYLE SKILLS · 04 SEASONS</p>
+    <h1>把歌词，<br><span class="h1-accent">砸</span>进画面。</h1>
+    <p class="lede">四个 Skill，逐帧拆解明日方舟危机合约 #1–#4 宣传 PV 的配色、字体、版式与文字动效。交给 AI Agent，就能照着复刻一季的视觉气质。</p>
+    <div class="hero-stats">
+      <div><b>04</b><span>季风格</span></div>
+      <div><b>12</b><span>份文档</span></div>
+      <div><b>25</b><span>fps 逐帧</span></div>
+      <div><b>338.6<small>s</small></b><span>原片总长</span></div>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-fill" href="#zhuoran">进入逐季拆解 <span>↓</span></a>
+      <a class="btn btn-line" href="https://github.com/Avalon2007/arknights-cc-style-skills" target="_blank" rel="noopener">GitHub 开源仓库 <span>↗</span></a>
+    </div>
+  </div>
+
+  <div class="hero-stage">
+    <div class="reel-viewport" id="reelViewport" aria-label="四季文字动效循环演示">
+      <div class="reel-canvas" id="reelCanvas">
+
+        <!-- 01 zhuoran -->
+        <div class="reel-frame z-frame" data-rf="zhuoran">
+          <div class="z-shot-a shot">
+            <div class="z-halftone"></div>
+            <div class="z-light"></div>
+            <div class="z-corners"></div>
+            <div class="z-guide" data-z-guide>NOTE THE</div>
+            <div class="z-main" data-z-main>CINDER</div>
+            <div class="z-sig">
+              <svg class="z-star" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 0 L38 22 L60 30 L38 38 L30 60 L22 38 L0 30 L22 22 Z" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+              <div class="z-sig1">SEASON 01 · STYLE STUDY</div>
+              <div class="z-sig2">CONTINGENCY ARCHIVE</div>
+            </div>
+          </div>
+          <div class="z-shot-b shot">
+            <div class="z-wall" data-z-wall>
+              <div class="z-row">ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;</div>
+              <div class="z-row">CINDER&nbsp;·&nbsp;CINDER&nbsp;·&nbsp;CINDER&nbsp;·&nbsp;CINDER&nbsp;·&nbsp;CINDER&nbsp;·&nbsp;CINDER&nbsp;·&nbsp;CINDER&nbsp;·&nbsp;CINDER&nbsp;·&nbsp;CINDER&nbsp;·&nbsp;CINDER&nbsp;·&nbsp;</div>
+              <div class="z-row">ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;</div>
+            </div>
+          </div>
+          <div class="z-shot-c shot">
+            <div class="z-final" data-z-final>
+              <div class="z-f1">OUT OF</div>
+              <div class="z-f2">THE ASH</div>
+            </div>
+            <div class="z-final-label" data-z-flabel>PYROLYSIS — STYLE 01</div>
+          </div>
+          <div class="bar bar-t" style="height:140px"></div>
+          <div class="bar bar-b" style="height:140px"></div>
+        </div>
+
+        <!-- 02 chaoxi -->
+        <div class="reel-frame c-frame" data-rf="chaoxi">
+          <div class="c-shot-a shot">
+            <div class="c-waterline"></div>
+            <div class="c-lantern"></div>
+            <div class="c-kicker">CONTINGENCY CONTRACT · II</div>
+            <div class="c-main" data-c-main>TIDEKEEPER</div>
+            <div class="c-sub" data-c-sub>A STYLE STUDY IN DEEP WATER — 02</div>
+            <div class="c-foot"><span class="l">TIDEKEEPER</span><span class="r">TIDEKEEPER</span></div>
+          </div>
+          <div class="c-shot-b shot">
+            <div class="c-lantern"></div>
+            <div class="c-sb-label">II · TIDEKEEPER</div>
+            <div class="c-down" data-c-down><span>D</span><span>R</span><span>O</span><span>W</span><span>N</span></div>
+            <div class="c-sb-foot">NO SHORE LEFT — NO SHORE LEFT</div>
+          </div>
+          <div class="c-shot-c shot">
+            <div class="c-lantern"></div>
+            <div class="c-rule"></div>
+            <div class="c-title" data-c-title><span>STILL</span><span>WATER</span></div>
+            <div class="c-mirror-l">STILL WATER</div>
+            <div class="c-mirror-r">STILL WATER</div>
+          </div>
+          <div class="bar bar-t" style="height:128px"></div>
+          <div class="bar bar-b" style="height:128px"></div>
+        </div>
+
+        <!-- 03 jingzui -->
+        <div class="reel-frame j-frame" data-rf="jingzui">
+          <div class="j-shot-a shot">
+            <div class="j-micro-tl">CONTINGENCY CONTRACT · III</div>
+            <div class="j-micro-tr">EVIDENCE / 01</div>
+            <div class="j-a-rule"></div>
+            <div class="j-a-word" data-j-a>COUNT</div>
+            <div class="j-a-sub">THE COST</div>
+          </div>
+          <div class="j-shot-b shot">
+            <div class="j-micro-tl">CONTINGENCY CONTRACT · III</div>
+            <div class="j-micro-tr">EVIDENCE / 02</div>
+            <div class="j-b-hollow" data-j-bh>VERDICT</div>
+            <div class="j-b-solid" data-j-bs>VERDICT</div>
+            <div class="j-b-rule"></div>
+          </div>
+          <div class="j-shot-c shot">
+            <div class="j-c-stair1">NO</div>
+            <div class="j-c-stair2">APPEAL</div>
+            <div class="j-c-word" data-j-c>SILENCE</div>
+            <div class="j-c-note">NO APPEAL · NO EXIT</div>
+            <div class="j-c-index">03</div>
+          </div>
+          <div class="bar bar-t" style="height:129px"></div>
+          <div class="bar bar-b" style="height:129px"></div>
+        </div>
+
+        <!-- 04 huguang -->
+        <div class="reel-frame h-frame" data-rf="huguang">
+          <div class="h-hud">
+            <span class="h-lab tl">CC#4 / ARCLIGHT</span>
+            <span class="h-lab tr">TARGET ACQUISITION</span>
+            <span class="h-lab bl">BATTLEPLAN 04</span>
+            <span class="h-lab br">1080P · 25 FPS</span>
+            <span class="h-cross c1"></span><span class="h-cross c2"></span><span class="h-cross c3"></span><span class="h-cross c4"></span>
+          </div>
+          <div class="h-shot-a shot">
+            <div class="h-group h-left" data-h-left><span class="h-mark"></span><span>SIGNAL</span></div>
+            <div class="h-group h-right" data-h-right><span>LOCKED</span><span class="h-mark"></span></div>
+            <div class="h-a-sub" data-h-sub>TWO-PART TITLE / SLIDE APART</div>
+          </div>
+          <div class="h-shot-b shot">
+            <div class="h-b-head">CALIBRATION SEQUENCE</div>
+            <div class="h-dial" data-h-dial>
+              <svg viewBox="0 0 620 620" aria-hidden="true">
+                <g fill="none" stroke="#5C9199">
+                  <circle cx="310" cy="310" r="292" stroke-opacity=".32"/>
+                  <circle cx="310" cy="310" r="252" stroke-opacity=".62" stroke-dasharray="2 20"/>
+                  <circle cx="310" cy="310" r="196" stroke-opacity=".42"/>
+                  <circle cx="310" cy="310" r="120" stroke-opacity=".3" stroke-dasharray="1 10"/>
+                  <path d="M310 10V610M10 310H610" stroke-opacity=".3"/>
+                  <path d="M118 118 L222 222" stroke-opacity=".55"/>
+                  <rect x="303" y="303" width="14" height="14" fill="#5C9199" stroke="none"/>
+                </g>
+              </svg>
+            </div>
+            <div class="h-b-words" data-h-words>
+              <div class="h-word" data-start="4" style="left:140px;top:468px"><span class="h-blk"></span><span class="h-txt" style="font-size:84px">CALIBRATE</span></div>
+              <div class="h-word" data-start="14" style="left:352px;top:612px"><span class="h-blk"></span><span class="h-txt" style="font-size:62px">FOCUS</span></div>
+              <div class="h-word" data-start="24" style="left:172px;top:728px"><span class="h-blk"></span><span class="h-txt" style="font-size:104px">LOCK</span></div>
+              <div class="h-word" data-start="34" style="left:700px;top:850px"><span class="h-blk"></span><span class="h-txt" style="font-size:72px">RELEASE</span></div>
+            </div>
+          </div>
+          <div class="h-shot-c shot">
+            <div class="h-c-title" data-h-ctitle><span>SYSTEM</span><span>READY</span></div>
+            <div class="h-c-band" data-h-cband></div>
+            <div class="h-c-line" data-h-cline></div>
+            <div class="h-c-end" data-h-cend>STYLE 04 / ARCLIGHT — END OF REEL</div>
+          </div>
+          <div class="bar bar-t" style="height:129px"></div>
+          <div class="bar bar-b" style="height:129px"></div>
+        </div>
+
+      </div>
+      <div class="reel-grain" aria-hidden="true"></div>
+    </div>
+
+    <div class="reel-tabs" id="reelTabs">
+      <button type="button" data-season="0"><i>01</i><span>浊燃</span><em>PYROLYSIS</em></button>
+      <button type="button" data-season="1"><i>02</i><span>潮曦</span><em>TIDEKEEPER</em></button>
+      <button type="button" data-season="2"><i>03</i><span>净罪</span><em>VERDICT</em></button>
+      <button type="button" data-season="3"><i>04</i><span>弧光</span><em>ARCLIGHT</em></button>
+    </div>
+    <div class="reel-meta">
+      <button type="button" class="reel-play" id="reelPlay">PAUSE</button>
+      <span id="reelReadout">PLAYING 01 / 04 · 000 / 150F</span>
+      <span class="reel-loop">24s LOOP · 600F · 25FPS</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 01 ZHUORAN ============================== -->
+<section class="chapter" id="zhuoran" data-theme="zhuoran">
+  <div class="poster-wrap">
+    <div class="poster z-poster" data-anim>
+      <div class="canvas scale-canvas">
+        <div class="pn-halftone"></div>
+        <div class="pz-kicker">01 / PYROLYSIS — 浊燃作战</div>
+        <div class="pz-smoke">SMOKE</div>
+        <div class="pz-proof">PROOF</div>
+        <div class="pz-strip"><div class="pz-strip-row">ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;ASHES&nbsp;·&nbsp;</div></div>
+        <div class="pz-sig">SEASON 01 · STYLE STUDY<br>CONTINGENCY ARCHIVE</div>
+        <div class="pz-meta">1920 × 1080 · 25 FPS · 遮幅 140</div>
+        <div class="pz-corners"></div>
+        <div class="bar bar-t" style="height:140px"></div>
+        <div class="bar bar-b" style="height:140px"></div>
+      </div>
+    </div>
+    <div class="poster-caption wrap"><span>FIG. 01 — KEY FRAME / 1920 × 1080 / 25 FPS</span><span>浊燃作战 · PYROLYSIS</span></div>
+  </div>
+
+  <div class="wrap chapter-inner">
+    <header class="chapter-head">
+      <div class="ch-index">01</div>
+      <div class="ch-titles">
+        <p class="ch-kicker">CONTINGENCY CONTRACT #1 · PYROLYSIS · 2023-11-16 · BV12a4y1S7MR</p>
+        <h2><span class="ch-cn">浊燃作战</span><span class="ch-en">PYROLYSIS</span></h2>
+        <p class="ch-one">灰烬般的黑白微观世界上，红色歌词像烙铁一样一下一下砸上去，最后整个画面烧成酒红。</p>
+      </div>
+      <div class="ch-facts">
+        <div><span>片长</span>84.2 s</div>
+        <div><span>遮幅</span>140 px</div>
+        <div><span>主强调</span>#CE080A</div>
+        <div><span>文档</span>3 份</div>
+      </div>
+    </header>
+
+    <div class="spec-grid">
+      <div>
+        <h3 class="label">适用 / FIT</h3>
+        <ul class="fit-list">
+          <li class="plus">有英文人声歌曲的歌词 PV、动态排版片头、活动预告</li>
+          <li class="plus">需要「词比画面响」的 15 至 60 秒短片</li>
+          <li class="minus">不适合：长段可读信息的讲解、底部常规字幕、明亮轻松的产品演示、多彩品牌规范</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="label">识别点 / SIGNATURE</h3>
+        <p class="recog-p">底图几乎无彩色（饱和像素大多在 0 到 8%），唯一强调色是正红；歌词本身就是主画面，没有底部字幕；一句歌换一种字体和动法。</p>
+        <p class="sig-tags">黑白实拍感 <b>/</b> 单一正红 <b>/</b> 歌词即版面</p>
+      </div>
+    </div>
+
+    <section class="block">
+      <h3 class="block-title"><span>配色</span><em>PALETTE · MEASURED</em></h3>
+      <div class="swatches">
+        <div class="swatch"><i class="chip" style="background:#000000"></i><div class="meta"><code>#000000</code><span>遮幅、抽底黑场</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#1B1C1F"></i><div class="meta"><code>#1B1C1F</code><span>墨底：黑白段天空</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#323232"></i><div class="meta"><code>#323232</code><span>文字标签框、遮挡面板</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#E0DFE3"></i><div class="meta"><code>#E0DFE3</code><span>纸白：白烟高亮</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#CE080A"></i><div class="meta"><code>#CE080A</code><span>正红：大标题</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#CA0514"></i><div class="meta"><code>#CA0514</code><span>小号歌词与标签</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#A90004"></i><div class="meta"><code>#A90004</code><span>暗场上的细衬线</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#850E0C"></i><div class="meta"><code>#850E0C</code><span>整屏红底</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#94000E"></i><div class="meta"><code>#94000E</code><span>红条擦除</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#701D23"></i><div class="meta"><code>#701D23</code><span>装饰色块</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#CC9869"></i><div class="meta"><code>#CC9869</code><span>火焰暖色</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#EEDFB2"></i><div class="meta"><code>#EEDFB2</code><span>火焰高光</span></div></div>
+      </div>
+      <p class="palette-note">叙事段（7.5–55.7s 与 67–84s）面积比：黑 39%、暗灰 16%、中灰 12%、白灰 11%、深红酒红 9%、火焰暖色 7%、正红 6%；文字段正红约 5%、灰阶约 92%；火焰段深红酒红 28%、暖色 22%、正红 16%、黑 27%。角色分工：灰阶做世界，正红只给文字和徽标，暖色只给火（完整火焰色阶 <code>#3F090D → #75211E → #A75339 → #CC9869 → #EEDFB2</code>），白字只用于主标题、超小标签和角标。</p>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>字体与版式</span><em>TYPE &amp; LAYOUT</em></h3>
+      <div class="type-grid">
+        <div class="specimen">
+          <div class="spec-row"><span class="sp sp-bodoni">CINDER / BACK</span><span class="spec-label">断笔高反差衬线<br>Bodoni Moda 700 + 遮罩切笔</span></div>
+          <div class="spec-row"><span class="sp sp-corm italic">All the mindless</span><span class="spec-label">细高斜衬线<br>Cormorant Garamond 300</span></div>
+          <div class="spec-row"><span class="sp sp-jost">START · PAIN AWAY</span><span class="spec-label">几何无衬线<br>Jost / League Spartan</span></div>
+          <div class="spec-row"><span class="sp sp-league">GLAZE ASTRAY</span><span class="spec-label">超窄重体<br>League Gothic / Antonio</span></div>
+          <div class="spec-row"><span class="sp sp-hand">burn slowly</span><span class="spec-label">手写<br>Nothing You Could Do</span></div>
+          <div class="spec-row"><span class="sp sp-song">浊燃</span><span class="spec-label">中文<br>思源宋体加切口处理</span></div>
+        </div>
+        <div class="type-notes">
+          <p>原片字体名无法确认，以上全部是开源替代。断笔效果 = 字体本身 + 遮罩裁掉部分笔画；SLOWLY 的跑道形 O 需自绘 SVG。大字可以出血、叠压主体；小字贴左缘网格（x≈165），不要居中漂着。</p>
+          <ul class="metrics">
+            <li><span>基准画幅</span><span>1920 × 1080</span></li>
+            <li><span>内容带</span><span>1920 × 800 · 2.4 : 1</span></li>
+            <li><span>满屏大字</span><span>字高 654 px</span></li>
+            <li><span>主关键词</span><span>字高 240 px · 画宽 67%</span></li>
+            <li><span>大歌词 / 小歌词</span><span>132–158 px / 26 px</span></li>
+            <li><span>微标签</span><span>8–14 px</span></li>
+            <li><span>固定签名块</span><span>中心 x≈957 · y 722–806</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>文字配方</span><em>MOTION RECIPES · 25 FPS</em></h3>
+      <div class="recipes">
+        <div class="recipe thead"><span>#</span><span>配方</span><span>看起来是什么</span><span>帧参数 / 原片时间</span></div>
+        <div class="recipe"><span class="r-idx">T1</span><span class="r-name">超疏引导词</span><span class="r-desc">小白字孤零零出现在画面正中，再补一个词并重新居中，整行上移到大标题上方。</span><span class="r-param">全是硬切；字距约 150px → 上移后 48px<br>13.28–13.52</span></div>
+        <div class="recipe"><span class="r-idx">T2</span><span class="r-name">红预闪主标题</span><span class="r-desc">大衬线词直接出现为红色，2 帧后变白，停留时极慢放大。</span><span class="r-param">f0–1 红 / f2–21 白；scale 线性 +1%<br>13.52–14.36</span></div>
+        <div class="recipe"><span class="r-idx">T3</span><span class="r-name">竖条切片退场</span><span class="r-desc">标题碎成红色竖条和阶梯小块，第 4 帧直接消失。</span><span class="r-param">3 帧切片 + 1 帧空；确定性哈希重分布<br>14.40–14.52</span></div>
+        <div class="recipe"><span class="r-idx">T4</span><span class="r-name">灰框标签弹出</span><span class="r-desc">每个词装进 #323232 矩形里，像贴纸一样错落，一个框带旋转。</span><span class="r-param">框先到、字后到 1–2 帧；5 帧内旋转归位<br>19.96–20.80</span></div>
+        <div class="recipe"><span class="r-idx">T8</span><span class="r-name">铺墙词组</span><span class="r-desc">整屏深灰窄体词重复 3 行，红底先闪一帧黑；末 4 帧压扁退场。</span><span class="r-param">f0 红 / f1 黑 / f2 红；横移 14→2px/帧；scaleY .95→.58<br>22.00–22.88</span></div>
+        <div class="recipe"><span class="r-idx">T14</span><span class="r-name">镜像对称拉开</span><span class="r-desc">词与其水平镜像重叠，从中心向两侧分开，接缝处形成图形。</span><span class="r-param">总宽 602 → 1250px；强 ease-out；副本 scaleX(-1)<br>24.72–25.04</span></div>
+        <div class="recipe"><span class="r-idx">T22</span><span class="r-name">终章抽底</span><span class="r-desc">红色大衬线压在灰白原野，背景突然抽成纯黑，字不动。</span><span class="r-param">f0 首行 / f10 次行 / f19 抽底；黑底 10 帧 + 全黑 6 帧<br>73.12–74.52</span></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>转场配方</span><em>TRANSITIONS</em></h3>
+      <div class="trans-grid">
+        <div class="trans"><b>1+8</b><p><strong>白闪开幕</strong>　光芒推到过曝，1 帧纯白，火焰从上缘向下铺满。<em>7.48–7.84</em></p></div>
+        <div class="trans"><b>3+2+1</b><p><strong>灰板遮挡换景</strong>　948px 灰板盖住（板后换景），缩成 290px 竖条，再变成词框。<em>19.76–19.96</em></p></div>
+        <div class="trans"><b>3</b><p><strong>黑闪换景</strong>　黑、插 1 帧下一组画面、黑，再进新镜。<em>22.88–22.96</em></p></div>
+        <div class="trans"><b>3</b><p><strong>红条收线</strong>　满宽红条逐帧下移变薄到 1px。<em>24.48–24.56</em></p></div>
+        <div class="trans"><b>1–4</b><p><strong>竖向像素拖尾</strong>　像素沿竖直方向拉丝挂下，拉丝后露出新镜。<em>35.60–35.72</em></p></div>
+        <div class="trans"><b>8</b><p><strong>洗白溶入彩色</strong>　新镜先以灰白雾状出现，再逐步恢复暖色与对比。<em>38.48–38.76</em></p></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>硬规则与禁忌</span><em>RULES</em></h3>
+      <div class="rules-grid">
+        <div class="rules-col must">
+          <h4>必须</h4>
+          <ul>
+            <li>底图去色；同一画面除正红外不引入第二强调色，暖色只属于火。</li>
+            <li>文字优先硬出现、切片、换字形、换词、闪帧；文字事件卡词头或强起音 ±4 帧内。</li>
+            <li>相邻两句歌词换字体、换动法；至少 5 种配方、3 种字体气质。</li>
+            <li>大字可以出血叠压主体；小字贴左缘网格 x≈165。</li>
+            <li>闪帧只给 1–3 帧；长频闪须考虑光敏观众，发布前加提示或拉长周期。</li>
+            <li>文字常跨镜头保留，把转场接缝藏在字后面；转场以硬切为主。</li>
+          </ul>
+        </div>
+        <div class="rules-col never">
+          <h4>禁止</h4>
+          <ul>
+            <li>打字机光标、弹性回弹、发光描边、底部字幕条。</li>
+            <li>柔和淡入 + 位移滑入 + 缓动三件套；进场的默认动作没有「淡入」。</li>
+            <li>emoji、圆角卡片、渐变字、霓虹光晕、弹跳缓动。</li>
+            <li>同一配方连续两句使用。</li>
+            <li>不搬用原片画面、徽标、角标锁定和歌词。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>交付前自检</span><em>CHECKLIST</em></h3>
+      <div class="check-grid">
+        <div class="check">去掉文字后底图基本是黑白（火焰段除外）</div>
+        <div class="check">红色只有配色表里的几档</div>
+        <div class="check">文字事件与词头或起音相差不超过 4 帧</div>
+        <div class="check">至少 5 种文字配方、3 种字体气质</div>
+        <div class="check">至少一处整屏铺墙、一处抽底保字、一处长停留小歌词</div>
+        <div class="check">遮幅 140px；定版与角标位置正确</div>
+        <div class="check">任意时间点 seek 两次画面一致</div>
+        <div class="check">没有沿用原片素材与歌词</div>
+      </div>
+      <div class="chapter-links">
+        <a class="doc-link" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-zhuoran-style/SKILL.md" target="_blank" rel="noopener"><b>SKILL.md</b> 主规范</a>
+        <a class="doc-link" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-zhuoran-style/references/text-motion.md" target="_blank" rel="noopener"><b>text-motion.md</b> 逐帧表与代码</a>
+        <a class="doc-link" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-zhuoran-style/references/breakdown.md" target="_blank" rel="noopener"><b>breakdown.md</b> 完整拆片</a>
+      </div>
+    </section>
+  </div>
+</section>
+
+<div class="cut" aria-hidden="true"><span>01 → 02</span><span class="cut-line"></span><span>抽底 → 长叠化 · 从灰烬入深海</span></div>
+
+<!-- ============================== 02 CHAOXI ============================== -->
+<section class="chapter" id="chaoxi" data-theme="chaoxi">
+  <div class="poster-wrap">
+    <div class="poster c-poster" data-anim>
+      <div class="canvas scale-canvas">
+        <div class="pc-lantern"></div>
+        <div class="pc-waterline"></div>
+        <div class="pc-kicker">02 / TIDEKEEPER — 潮曦作战</div>
+        <div class="pc-salt">SALT</div>
+        <div class="pc-psalm">PSALM</div>
+        <div class="pc-foot-l">SALT PSALM</div>
+        <div class="pc-foot-r">SALT PSALM</div>
+        <div class="pc-meta">1920 × 1080 · 25 FPS · 遮幅 128</div>
+        <div class="bar bar-t" style="height:128px"></div>
+        <div class="bar bar-b" style="height:128px"></div>
+      </div>
+    </div>
+    <div class="poster-caption wrap"><span>FIG. 02 — KEY FRAME / 1920 × 1080 / 25 FPS</span><span>潮曦作战 · TIDEKEEPER</span></div>
+  </div>
+
+  <div class="wrap chapter-inner">
+    <header class="chapter-head">
+      <div class="ch-index">02</div>
+      <div class="ch-titles">
+        <p class="ch-kicker">CONTINGENCY CONTRACT #2 · 2024-03-23 · BV1tx421k7PP · 77.1 s</p>
+        <h2><span class="ch-cn">潮曦作战</span><span class="ch-en">TIDEKEEPER</span></h2>
+        <p class="ch-one">暗蓝色的海底梦境里，一本高级时尚杂志的标题字被潮水打散又拼回去。</p>
+      </div>
+      <div class="ch-facts">
+        <div><span>片长</span>77.1 s</div>
+        <div><span>遮幅</span>128 px</div>
+        <div><span>主强调</span>#D1C68D</div>
+        <div><span>文档</span>3 份</div>
+      </div>
+    </header>
+
+    <div class="spec-grid">
+      <div>
+        <h3 class="label">适用 / FIT</h3>
+        <ul class="fit-list">
+          <li class="plus">英文歌词 PV、深海 / 水 / 梦境题材预告、活动主视觉动画</li>
+          <li class="plus">需要「字即画面」的 15 至 30 秒段落</li>
+          <li class="minus">不适合：需要清楚阅读的长字幕、中文大段排版、明快亮色的产品介绍、战术 HUD 类画面</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="label">识别点 / SIGNATURE</h3>
+        <p class="recog-p">纯白、发丝级细线的衬线巨字，字母大小混排、负字距互咬；背景永远是水、漩涡、生物纹理；一盏暖色提灯做视觉锚点；没有底部字幕，歌词全部排进画面。</p>
+        <p class="sig-tags">蓝黑水景 <b>/</b> 超细衬线 <b>/</b> 提灯黄锚点</p>
+      </div>
+    </div>
+
+    <section class="block">
+      <h3 class="block-title"><span>配色</span><em>PALETTE · MEASURED</em></h3>
+      <div class="swatches">
+        <div class="swatch"><i class="chip" style="background:#010001"></i><div class="meta"><code>#010001</code><span>黑边与最深处</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#161822"></i><div class="meta"><code>#161822</code><span>深渊底</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#212941"></i><div class="meta"><code>#212941</code><span>海军蓝</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#324269"></i><div class="meta"><code>#324269</code><span>深潮蓝</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#4566A2"></i><div class="meta"><code>#4566A2</code><span>潮蓝：水面与漩涡</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#7BA0C8"></i><div class="meta"><code>#7BA0C8</code><span>浪花蓝</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#95AAC6"></i><div class="meta"><code>#95AAC6</code><span>浪花高光</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#D1C68D"></i><div class="meta"><code>#D1C68D</code><span>提灯黄：唯一暖锚点</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#88774B"></i><div class="meta"><code>#88774B</code><span>金：金砂金刺</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#FFFFFF"></i><div class="meta"><code>#FFFFFF</code><span>字白：所有歌词与主标题</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#F9F7EE"></i><div class="meta"><code>#F9F7EE</code><span>象牙白：离场标题</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#FBF1E0"></i><div class="meta"><code>#FBF1E0</code><span>晨光：末版日出</span></div></div>
+      </div>
+      <p class="palette-note">全片 k-means（含黑边）：纯黑 32%、蓝灰暗部 41%、中蓝 15%、近白 5%、土金与灯黄约 4%。暖色面积很小，只在提灯、金砂金刺、末版日出出现；冷色占绝对主体。资讯卡另用亮底（#F6F6F6 / #FDB945 / #2B2528），不进入主体段。</p>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>字体与版式</span><em>TYPE &amp; LAYOUT</em></h3>
+      <div class="type-grid">
+        <div class="specimen">
+          <div class="spec-row"><span class="sp sp-bodoni-400 italic">TIDEKEEPER</span><span class="spec-label">衬线大字<br>Bodoni Moda 400 · opsz 最大</span></div>
+          <div class="spec-row"><span class="sp sp-corm">without a lifeline</span><span class="spec-label">宽字距小行 / 镜像脚线<br>Cormorant Garamond</span></div>
+          <div class="spec-row"><span class="sp sp-jost-tracked">CONTINGENCY CONTRACT II</span><span class="spec-label">末版英文与资讯卡<br>Jost / Montserrat</span></div>
+          <div class="spec-row"><span class="sp sp-song-light">潮曦作战</span><span class="spec-label">末版中文细宋<br>思源宋体 Light</span></div>
+        </div>
+        <div class="type-notes">
+          <p>原片衬线大字特征是竖画粗、横画发丝细、衬线尖长，用 Bodoni Moda 代。文字不加阴影、不加发光、不加描边（退场时的发丝描边除外）。构图：主字居中或偏左压提灯；阶梯版逐行右移并出画；对称版关于 x=960 对称；大字允许被黑边裁掉。</p>
+          <ul class="metrics">
+            <li><span>基准画幅</span><span>1920 × 1080</span></li>
+            <li><span>主体遮幅</span><span>上下各 128 px · 4:3 可视 1920×824</span></li>
+            <li><span>片头游戏标</span><span>黑边各 268 px · ≈ 3.5 : 1</span></li>
+            <li><span>顶满 / 巨字</span><span>≈ 820 px / 280–500 px</span></li>
+            <li><span>主标题</span><span>两行各 160–180 px</span></li>
+            <li><span>居中组 / 小行</span><span>112px + 37px / ≈ 21 px</span></li>
+            <li><span>脚线 / 同屏字高比</span><span>≈ 9 px / 不小于 3 倍</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>文字配方</span><em>MOTION RECIPES · 25 FPS</em></h3>
+      <div class="recipes">
+        <div class="recipe thead"><span>#</span><span>配方</span><span>看起来是什么</span><span>帧参数 / 原片时间</span></div>
+        <div class="recipe"><span class="r-idx">T1</span><span class="r-name">逐字错帧飞入</span><span class="r-desc">各字母从不同方向窜入，首帧横向变形，停稳后整组左漂。</span><span class="r-param">起始错帧 0,1,2,3,4,6；3–4 帧归正；残余位移 ×0.45/帧；漂移 5px/帧<br>43.76</span></div>
+        <div class="recipe"><span class="r-idx">T4</span><span class="r-name">字距塌缩与撑开</span><span class="r-desc">所有字母叠成一团白，瞬间撑满画宽——本片最常用的手法。</span><span class="r-param">7 帧；词宽 1551 → 1792 px；字高 351 → 280 px<br>58.84 / 59.12</span></div>
+        <div class="recipe"><span class="r-idx">T5</span><span class="r-name">纵向翻转拉满</span><span class="r-desc">字压成一条再翻起顶满画面，第二组晚 2 帧。</span><span class="r-param">scaleY .21 .10 .46 .94 .98 1<br>46.96–47.36</span></div>
+        <div class="recipe"><span class="r-idx">T9</span><span class="r-name">水面镜像字</span><span class="r-desc">左半词、右半倒影，笔画从上下坠入漩涡，分三波。</span><span class="r-param">三波 35.12 / 35.48 / 35.88；每笔约 4 帧<br>35.04–37.80</span></div>
+        <div class="recipe"><span class="r-idx">T11</span><span class="r-name">首尾字母回声</span><span class="r-desc">首末字母向两侧复制出拖影，末段线性淡出。</span><span class="r-param">宽 459 → 901（3 帧）→ 1045 px<br>47.84–49.48</span></div>
+        <div class="recipe"><span class="r-idx">T13</span><span class="r-name">主标题常驻</span><span class="r-desc">两行捏腰斜体标题不动，背景连换 4 次，给眼睛休息。</span><span class="r-param">撑开约 42 帧，之后 0.95px/帧变宽<br>59.12–71.6</span></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>转场配方</span><em>TRANSITIONS</em></h3>
+      <div class="trans-grid">
+        <div class="trans"><b>≈16</b><p><strong>故障拉伸闪白</strong>　标题故障 → 纵向拉长 → 白团，切进强光，黑边同时打开。<em>8.68–9.56</em></p></div>
+        <div class="trans"><b>≈20</b><p><strong>长叠化</strong>　新景的蓝色光柱先浮出，旧光源最后消失。<em>16.2–17.0</em></p></div>
+        <div class="trans"><b>13</b><p><strong>墨团吞没</strong>　不规则黑团从上缘长大盖满，再从右下退去露出新景。<em>19.04–19.52</em></p></div>
+        <div class="trans"><b>1</b><p><strong>字不动底硬切</strong>　文字保持，背景一帧换掉——歌词段默认换景方式。<em>43.92 / 46.60</em></p></div>
+        <div class="trans"><b>7+18</b><p><strong>大字先行 + 液体溅射</strong>　底图压暗 28%，大词撑开，透明液体从中心炸开当擦除。<em>58.84–59.9</em></p></div>
+        <div class="trans"><b>9+5</b><p><strong>双曝定版</strong>　黑边加速展开，长廊与天海双重曝光，水幕分开。<em>73.0–73.56</em></p></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>硬规则与禁忌</span><em>RULES</em></h3>
+      <div class="rules-grid">
+        <div class="rules-col must">
+          <h4>必须</h4>
+          <ul>
+            <li>大字纯白、无阴影无发光，靠背景够暗来保证对比；字高比 ≥ 3 倍，允许字母互咬、出画。</li>
+            <li>动字时背景只做慢运动；背景切换不打断正在停稳的字。</li>
+            <li>冷色占绝对主体，暖色面积控制在个位数百分比；一个小型暖色主体贯穿歌词段。</li>
+            <li>文字动作首帧位移最大，之后匀速漂移，不停死；出现即硬出。</li>
+            <li>一句词换一种配方，相邻两句不重复同一种动法。</li>
+            <li>密集段之后给一个常驻大标题；前三分之一留给无字画面（原片 9.3–35s 没有字）。</li>
+          </ul>
+        </div>
+        <div class="rules-col never">
+          <h4>禁止</h4>
+          <ul>
+            <li>红色强调色（#1 浊燃的做法）。红只在资讯卡与棱彩漏光里出现，不做强调色。</li>
+            <li>底部常规字幕条、逐字打字机、弹跳缓动。</li>
+            <li>粗黑体或圆体做歌词大字。</li>
+            <li>整段都用强动效；文字加阴影、发光、描边（退场描边除外）。</li>
+            <li>照抄原片歌词、徽记、角色卡素材。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>交付前自检</span><em>CHECKLIST</em></h3>
+      <div class="check-grid">
+        <div class="check">黑边 128px，末版全屏</div>
+        <div class="check">前三分之一是否留给无字画面</div>
+        <div class="check">大字是高对比细衬线、纯白、没有发光</div>
+        <div class="check">至少一处字距塌缩或撑开、一处错帧飞入、一处换版切片</div>
+        <div class="check">有一个贯穿歌词段的暖色小物体</div>
+        <div class="check">主标题停住至少 4 秒，期间背景换过景</div>
+        <div class="check">文字事件落在强拍 ±1 帧</div>
+        <div class="check">同一帧号重复渲染结果一致；未用原片素材、歌词全文或官方徽记</div>
+      </div>
+      <div class="chapter-links">
+        <a class="doc-link" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-chaoxi-style/SKILL.md" target="_blank" rel="noopener"><b>SKILL.md</b> 主规范</a>
+        <a class="doc-link" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-chaoxi-style/references/text-motion.md" target="_blank" rel="noopener"><b>text-motion.md</b> 逐帧表与代码</a>
+        <a class="doc-link" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-chaoxi-style/references/breakdown.md" target="_blank" rel="noopener"><b>breakdown.md</b> 完整拆片</a>
+      </div>
+    </section>
+  </div>
+</section>
+
+<div class="cut" aria-hidden="true"><span>02 → 03</span><span class="cut-line"></span><span>提取精华 · 由水入铁，字成为判词</span></div>
+
+<!-- ============================== 03 JINGZUI ============================== -->
+<section class="chapter" id="jingzui" data-theme="jingzui">
+  <div class="poster-wrap">
+    <div class="poster j-poster" data-anim>
+      <div class="canvas scale-canvas">
+        <div class="pj-micro-tl">CONTINGENCY CONTRACT · III</div>
+        <div class="pj-micro-tr">净罪作战 / 03</div>
+        <div class="pj-oath">OATH</div>
+        <div class="pj-iron-ghost">IRON</div>
+        <div class="pj-iron">IRON</div>
+        <div class="pj-note">SILENCE IS THE VERDICT</div>
+        <div class="pj-index">03</div>
+        <div class="pj-rule"></div>
+        <div class="bar bar-t" style="height:129px"></div>
+        <div class="bar bar-b" style="height:129px"></div>
+      </div>
+    </div>
+    <div class="poster-caption wrap"><span>FIG. 03 — KEY FRAME / 1920 × 1080 / 25 FPS</span><span>净罪作战 · VERDICT</span></div>
+  </div>
+
+  <div class="wrap chapter-inner">
+    <header class="chapter-head">
+      <div class="ch-index">03</div>
+      <div class="ch-titles">
+        <p class="ch-kicker">CONTINGENCY CONTRACT #3 · 2025-01-31 · BV1znfZYDE8n · 86.3 s</p>
+        <h2><span class="ch-cn">净罪作战</span><span class="ch-en">VERDICT</span></h2>
+        <p class="ch-one">把一首重型歌曲的单词砸到屏幕上，红字像刻上去的判词，三维红黑金属场景在字缝里滑过。</p>
+      </div>
+      <div class="ch-facts">
+        <div><span>片长</span>86.3 s</div>
+        <div><span>遮幅</span>129 px</div>
+        <div><span>主强调</span>#F8193D</div>
+        <div><span>文档</span>3 份</div>
+      </div>
+    </header>
+
+    <div class="spec-grid">
+      <div>
+        <h3 class="label">适用 / FIT</h3>
+        <ul class="fit-list">
+          <li class="plus">歌词 MV、战斗或赛季预告、产品发布的「金句段」、需要强节奏压迫感的 15 至 30 秒短片</li>
+          <li class="minus">不适合：讲解类长文案、数据图表、温柔治愈题材、需要读完整句中文的场合（动势字全是英文大写短词）</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="label">识别点 / SIGNATURE</h3>
+        <p class="recog-p">主角是字：歌词段占正片约 29%，字高常到内容区的四分之一到八成五，画面是字的背景。配色极窄：一个暖红、一个灰白、一个深灰，加纯黑遮幅。所有东西都在动：指数减速进场、中段慢漂、出场加速。</p>
+        <p class="sig-tags">超窄巨型大写 <b>/</b> 红白黑三色 <b>/</b> 字就是主角</p>
+      </div>
+    </div>
+
+    <section class="block">
+      <h3 class="block-title"><span>配色</span><em>PALETTE · MEASURED</em></h3>
+      <div class="swatches">
+        <div class="swatch"><i class="chip" style="background:#141414"></i><div class="meta"><code>#141414</code><span>深灰底：字版面底色 50–80%</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#000000"></i><div class="meta"><code>#000000</code><span>纯黑：上下遮幅 129px</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#E6E6E6"></i><div class="meta"><code>#E6E6E6</code><span>灰白：重音词、小字 11–20%</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#F8193D"></i><div class="meta"><code>#F8193D</code><span>警示红：歌词默认色 14–20%</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#FA173C"></i><div class="meta"><code>#FA173C</code><span>标题卡红</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#1C0B0D"></i><div class="meta"><code>#1C0B0D</code><span>暗栗：徽章陈列背景</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#3C151A"></i><div class="meta"><code>#3C151A</code><span>暗栗亮部</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#BC1C35"></i><div class="meta"><code>#BC1C35</code><span>丝红：红色发丝宏观段</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#540912"></i><div class="meta"><code>#540912</code><span>暗丝红</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#23141A"></i><div class="meta"><code>#23141A</code><span>落版灰紫红底</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#3C222C"></i><div class="meta"><code>#3C222C</code><span>落版灰紫亮部</span></div></div>
+        <div class="swatch note-swatch"><div class="meta"><span class="ns-rule">颜色规则</span><span>红是默认，白是例外（重音词、虚词、引出下一句的词）。「散的时候白，归位变红」；不用第三种强调色，不渐变，不发光。</span></div></div>
+      </div>
+      <p class="palette-note">实测值（ffmpeg bt709 解码）。歌词段面积比：深灰底 50–80%、灰白 11–20%、警示红 14–20%。深灰底上有很淡的点阵纹（目测）。</p>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>字体与版式</span><em>TYPE &amp; LAYOUT</em></h3>
+      <div class="type-grid">
+        <div class="specimen">
+          <div class="spec-row"><span class="sp sp-league-xl">VERDICT</span><span class="spec-label">超窄重黑体全大写<br>League Gothic · 备选 Anton / Antonio</span></div>
+          <div class="spec-row"><span class="sp sp-eb">CONTINGENCY CONTRACT III</span><span class="spec-label">微字：小号衬线大写<br>EB Garamond</span></div>
+          <div class="spec-row"><span class="sp sp-league-skew">DRAW / ME / BE</span><span class="spec-label">跑马灯：重斜体窄体词<br>League Gothic + skewX(-10°)</span></div>
+          <div class="spec-row"><span class="sp sp-song">净罪作战</span><span class="spec-label">中文只出现在结尾落版<br>与衣装页；动势段不放中文</span></div>
+        </div>
+        <div class="type-notes">
+          <p>原片字体未识别，均为开源替代。实测字宽 / 字高 0.29–0.42，竖笔约为字高 0.17；替代字体偏宽时做横向压缩，让 H 墨迹宽约等于 0.38 字高。版式不居中堆字：词钉在内容区边缘，一个贴上沿 y=130，下一个贴下沿 y=950；阶梯排布后词右移下移约半个到一个字高。</p>
+          <ul class="metrics">
+            <li><span>动势段画幅</span><span>1920 × 822 · ≈ 2.34 : 1</span></li>
+            <li><span>遮幅</span><span>上下各 129 px</span></li>
+            <li><span>满幅单词 / 大词</span><span>540–700 px / 250–450 px</span></li>
+            <li><span>常规歌词 / 虚词</span><span>140–190 px / 80–90 px</span></li>
+            <li><span>微字</span><span>14–22 px</span></li>
+            <li><span>大小对比 / 词距</span><span>常 1 : 0.6，巨词对虚词 ≥3.6 : 1 / ≈0.7 字高</span></li>
+            <li><span>节奏</span><span>≈ 144 BPM · 约 10.4 帧/拍</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>文字配方</span><em>MOTION RECIPES · 25 FPS</em></h3>
+      <div class="recipes">
+        <div class="recipe thead"><span>#</span><span>配方</span><span>看起来是什么</span><span>帧参数 / 原片时间</span></div>
+        <div class="recipe"><span class="r-idx">02</span><span class="r-name">追踪收拢飞入 + 上抽</span><span class="r-desc">从右飞入，字距由散收紧，末尾向上抽走。</span><span class="r-param">x 偏移 954→0 共 20 帧（×0.66/帧）；出场 6,10,16,24,36,50,70<br>26.44–27.24</span></div>
+        <div class="recipe"><span class="r-idx">04</span><span class="r-name">描边预告钻出</span><span class="r-desc">空心字母先占位，实心从下补进，一帧一字。</span><span class="r-param">实心 y 224,90,66,46,32…0（约 ×0.75/帧）<br>42.72–43.96</span></div>
+        <div class="recipe"><span class="r-idx">05</span><span class="r-name">空心领先一帧</span><span class="r-desc">巨词 1px 轮廓先冲上来，实心走同一轨迹晚 1 帧。</span><span class="r-param">y 340,229,168,127,97,74…；空心用 k+1<br>44.04–44.48</span></div>
+        <div class="recipe"><span class="r-idx">06</span><span class="r-name">逐字跳位归队</span><span class="r-desc">字母散在各处，每帧瞬移一个回原位，不补间。</span><span class="r-param">顺序打乱；齐后整组加速上移<br>36.20–36.48</span></div>
+        <div class="recipe"><span class="r-idx">10</span><span class="r-name">巨词当擦除板</span><span class="r-desc">565px 白词带实心块从右扫过全屏，然后缩成角落小回声。</span><span class="r-param">每帧 97,64,50,42,36,35,34,36,40,50,72,286 px<br>29.96–30.56</span></div>
+        <div class="recipe"><span class="r-idx">15</span><span class="r-name">单词弹大</span><span class="r-desc">整屏级单词从扁小弹到满幅。</span><span class="r-param">高 54% → 100%，宽 73% → 100%，12 帧<br>41.44–41.92</span></div>
+        <div class="recipe"><span class="r-idx">23</span><span class="r-name">竖排钉右</span><span class="r-desc">转 90° 的长词从右滑入贴边，减速到 x≈1600 再加速左出。</span><span class="r-param">左缘减速入 → 停 → 加速出<br>30.68–31.60</span></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>转场配方</span><em>TRANSITIONS</em></h3>
+      <div class="trans-grid">
+        <div class="trans"><b>3+7</b><p><strong>红填反相</strong>　红自下填到 30 / 70 / 100%，下一帧反相成深灰底红标。<em>11.28–11.64</em></p></div>
+        <div class="trans"><b>5–6</b><p><strong>像素拉丝</strong>　按列把像素纵向拉长，强度先升后降，中点换镜。<em>11.68 / 15.00 / 19.12</em></p></div>
+        <div class="trans"><b>1+4</b><p><strong>网点 + 色块擦</strong>　一帧网点化，白和红矩形块依次擦过露出巨字。<em>16.76–16.92</em></p></div>
+        <div class="trans"><b>3–4</b><p><strong>下一句扫过</strong>　下一句以 4 倍红字从底部扫过，再硬切正常版式。<em>27.16–27.60</em></p></div>
+        <div class="trans"><b>8</b><p><strong>遮罩字过曝</strong>　字形遮罩里画面偏紫后转黄白光斑，全屏过曝后显出下一镜。<em>49.40–49.72</em></p></div>
+        <div class="trans"><b>4</b><p><strong>闪白开幅</strong>　曝光爬升到 1 帧纯白，遮幅从 129 收到 0。<em>55.00–55.16</em></p></div>
+        <div class="trans"><b>4</b><p><strong>故障拼装落版</strong>　白色团块、红色像素化、粉色拉丝、落版，各约 1 帧。<em>81.08–81.20</em></p></div>
+        <div class="trans"><b>3</b><p><strong>径向碎裂</strong>　画面碎成放射状颗粒，进三维高潮。<em>76.16–76.28</em></p></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>硬规则与禁忌</span><em>RULES</em></h3>
+      <div class="rules-grid">
+        <div class="rules-col must">
+          <h4>必须</h4>
+          <ul>
+            <li>动势段底色 #141414 + 上下 129px 纯黑遮幅。</li>
+            <li>强调色只有 #F8193D 与 #E6E6E6；红是默认，白是例外。</li>
+            <li>超窄重体全大写，至少一半句子字高超过 180px，每段至少一次超过 500px。</li>
+            <li>字词钉边、阶梯错位、允许出血；微字与巨字成对出现。</li>
+            <li>进场指数减速、中段慢漂、出场加速；大字落点对音头 0–3 帧内。</li>
+            <li>一个词 3–6 帧内读得出；一句 0.6–1.4 秒；连续两句换配方。</li>
+          </ul>
+        </div>
+        <div class="rules-col never">
+          <h4>禁止</h4>
+          <ul>
+            <li>淡入淡出当作换词手段；整句居中静止字幕条。</li>
+            <li>圆角、柔和投影、渐变字、发光字、描边加投影的综艺字。</li>
+            <li>蓝色科技 UI 色、多彩强调色；动势段放中文长句。</li>
+            <li>每句都上故障特效；同一配方连用两句。</li>
+            <li>把原片的徽记、标志、歌词照搬进自己的作品。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>交付前自检</span><em>CHECKLIST</em></h3>
+      <div class="check-grid">
+        <div class="check">暂停任意歌词帧：只有深灰、红、灰白 + 拼贴，遮幅 129px</div>
+        <div class="check">每个词 6 帧内可读，停稳后仍在缓慢移动</div>
+        <div class="check">至少 5 种不同配方，没有连用</div>
+        <div class="check">至少 1 个词占内容高度六成以上</div>
+        <div class="check">有小衬线微字或跑马灯与巨字形成对比</div>
+        <div class="check">换词没有透明度淡入</div>
+        <div class="check">重音词落在音头 0–3 帧内</div>
+        <div class="check">特效转场 ≤16 帧，拉丝与故障 ≤8 帧；两次渲染逐帧一致</div>
+      </div>
+      <div class="chapter-links">
+        <a class="doc-link" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-jingzui-style/SKILL.md" target="_blank" rel="noopener"><b>SKILL.md</b> 主规范</a>
+        <a class="doc-link" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-jingzui-style/references/text-motion.md" target="_blank" rel="noopener"><b>text-motion.md</b> 逐帧表与代码</a>
+        <a class="doc-link" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-jingzui-style/references/breakdown.md" target="_blank" rel="noopener"><b>breakdown.md</b> 完整拆片</a>
+      </div>
+    </section>
+  </div>
+</section>
+
+<div class="cut" aria-hidden="true"><span>03 → 04</span><span class="cut-line"></span><span>红填反相 → 白场开遮幅 · 由字入装置</span></div>
+
+<!-- ============================== 04 HUGUANG ============================== -->
+<section class="chapter" id="huguang" data-theme="huguang">
+  <div class="poster-wrap">
+    <div class="poster h-poster" data-anim>
+      <div class="canvas scale-canvas">
+        <div class="ph-kicker">04 / ARCLIGHT — 弧光作战</div>
+        <div class="ph-block" data-ph-block></div>
+        <div class="ph-title">PROTOCOL</div>
+        <div class="ph-underline"></div>
+        <div class="ph-dial">
+          <svg viewBox="0 0 520 520" aria-hidden="true">
+            <g fill="none" stroke="#5C9199">
+              <circle cx="260" cy="260" r="244" stroke-opacity=".4"/>
+              <circle cx="260" cy="260" r="204" stroke-opacity=".7" stroke-dasharray="2 18"/>
+              <circle cx="260" cy="260" r="152" stroke-opacity=".45"/>
+              <circle cx="260" cy="260" r="86" stroke-opacity=".3" stroke-dasharray="1 9"/>
+              <path d="M260 6V514M6 260H514" stroke-opacity=".35"/>
+              <path d="M86 86 L180 180" stroke-opacity=".6"/>
+              <rect x="254" y="254" width="12" height="12" fill="#5C9199" stroke="none"/>
+            </g>
+          </svg>
+        </div>
+        <div class="ph-spec">
+          <div><i></i>CH.04 / TARGET LOCK</div>
+          <div><i></i>R1 · SLIDE APART</div>
+          <div><i></i>129PX LETTERBOX</div>
+        </div>
+        <div class="ph-meta">1920 × 1080 · 25 FPS · 遮幅 129</div>
+        <div class="ph-cross c1"></div><div class="ph-cross c2"></div><div class="ph-cross c3"></div><div class="ph-cross c4"></div>
+        <div class="bar bar-t" style="height:129px"></div>
+        <div class="bar bar-b" style="height:129px"></div>
+      </div>
+    </div>
+    <div class="poster-caption wrap"><span>FIG. 04 — KEY FRAME / 1920 × 1080 / 25 FPS</span><span>弧光作战 · ARCLIGHT</span></div>
+  </div>
+
+  <div class="wrap chapter-inner">
+    <header class="chapter-head">
+      <div class="ch-index">04</div>
+      <div class="ch-titles">
+        <p class="ch-kicker">CONTINGENCY CONTRACT #4 · ARCLIGHT · 2025-08-10 · BV1vAtvzLEdx · 91.0 s</p>
+        <h2><span class="ch-cn">弧光作战</span><span class="ch-en">ARCLIGHT</span></h2>
+        <p class="ch-one">一台精密装置在黑暗里启动、校准、点火、锁定目标，字是装置面板的一部分。</p>
+      </div>
+      <div class="ch-facts">
+        <div><span>片长</span>91.0 s</div>
+        <div><span>遮幅</span>129 px</div>
+        <div><span>主强调</span>#5C9199</div>
+        <div><span>文档</span>3 份</div>
+      </div>
+    </header>
+
+    <div class="spec-grid">
+      <div>
+        <h3 class="label">适用 / FIT</h3>
+        <ul class="fit-list">
+          <li class="plus">活动与赛季预告、硬件或系统类产品片头、数据与版本发布</li>
+          <li class="plus">15 至 60 秒的无旁白动态版式</li>
+          <li class="minus">不适合：角色剧情 PV、需要连续可读的长字幕、温暖生活类内容、中文大段排版（主体几乎只用英文）</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="label">识别点 / SIGNATURE</h3>
+        <p class="recog-p">颜色几乎只有青灰一条色阶（高饱和像素 0.18%）；大字是圆 O 的几何无衬线而不是衬线；文字短而少、停得住；主角是机械和界面；中段会整段翻成高亮撞色的广告版式。</p>
+        <p class="sig-tags">青灰色阶 <b>/</b> 几何无衬线 <b>/</b> 机械与 HUD</p>
+      </div>
+    </div>
+
+    <section class="block">
+      <h3 class="block-title"><span>配色</span><em>PALETTE · MEASURED</em></h3>
+      <div class="swatches">
+        <div class="swatch"><i class="chip" style="background:#010101"></i><div class="meta"><code>#010101</code><span>主底：近纯黑 35%</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#131719"></i><div class="meta"><code>#131719</code><span>暗部</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#2B373B"></i><div class="meta"><code>#2B373B</code><span>深结构：深青灰</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#55696D"></i><div class="meta"><code>#55696D</code><span>钢灰：中青灰</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#5C9199"></i><div class="meta"><code>#5C9199</code><span>强调青灰：横带、小方块</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#407482"></i><div class="meta"><code>#407482</code><span>深青：竖色板</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#8DA4A3"></i><div class="meta"><code>#8DA4A3</code><span>雾灰：标签小字</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#D1DCCB"></i><div class="meta"><code>#D1DCCB</code><span>鼠尾草：偏绿米白</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#DFDCD0"></i><div class="meta"><code>#DFDCD0</code><span>标题米白（不用纯白）</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#F9FBEC"></i><div class="meta"><code>#F9FBEC</code><span>歌词字</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#EDF0D5"></i><div class="meta"><code>#EDF0D5</code><span>占位色块</span></div></div>
+        <div class="swatch"><i class="chip" style="background:#F4F4D4"></i><div class="meta"><code>#F4F4D4</code><span>徽标卡与通栏横带</span></div></div>
+      </div>
+      <p class="palette-note">主体段（7.5–70.8s，不含遮幅）面积比：近纯黑 35%、暗灰 22%、深青灰 18%、中青灰 12%、偏绿米白 13%。唯一强调色是青灰；红 <code>#8E0008</code> 全片只当一根 7px 竖线用。亮段与广告段（70.8–77s）整段切到天蓝 #6CEAF9 / 珊瑚橙 #F08228 撞色，不泄进主体。</p>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>字体与版式</span><em>TYPE &amp; LAYOUT</em></h3>
+      <div class="type-grid">
+        <div class="specimen">
+          <div class="spec-row"><span class="sp sp-jost-heavy sp-stroked">PROTOCOL</span><span class="spec-label">几何无衬线，圆 O<br>Jost 700 + 同色描边 0.05em</span></div>
+          <div class="spec-row"><span class="sp sp-jost-num">00:04</span><span class="spec-label">超大数字<br>font-size 145px · cap 107px</span></div>
+          <div class="spec-row"><span class="sp sp-jost-caps">TARGET ACQUISITION</span><span class="spec-label">标签 / HUD 小字<br>letter-spacing .32em</span></div>
+          <div class="spec-row"><span class="sp sp-song">弧光作战</span><span class="spec-label">中文标题<br>本项目补充</span></div>
+        </div>
+        <div class="type-notes">
+          <p>原片外观接近 ITC Avant Garde Gothic（目测）。开源替代 TeX Gyre Adventor Bold（备选 URW Gothic / Jost）；它笔画偏细，加同色描边约 0.05em。标题米白 #DFDCD0 不用纯白，不加发光、描边装饰、渐变。层级只做两端：60px 以上大字配 6–16px 小字，中间不设层级。</p>
+          <ul class="metrics">
+            <li><span>基准画幅</span><span>1920 × 1080 · 主体 129px 遮幅</span></li>
+            <li><span>内容区</span><span>y 129–950 · ≈ 2.35 : 1</span></li>
+            <li><span>超大数字 / 主标题</span><span>cap 107px / cap 62px</span></li>
+            <li><span>歌词词 x 高 / 标签</span><span>23px（42px）/ 16px（22px）</span></li>
+            <li><span>纹理小字</span><span>6px（9px）</span></li>
+            <li><span>HUD 十字网格</span><span>(443,302) (1477,302) (443,778) (1477,778)</span></li>
+            <li><span>边距 / 字距</span><span>主标题左 61、右 83 / -0.02 至 -0.04em</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>文字配方</span><em>MOTION RECIPES · 25 FPS</em></h3>
+      <div class="recipes">
+        <div class="recipe thead"><span>#</span><span>配方</span><span>看起来是什么</span><span>帧参数 / 原片时间</span></div>
+        <div class="recipe"><span class="r-idx">R1</span><span class="r-name">两端滑开</span><span class="r-desc">两组词从靠中间处向两侧弹开，很快停住，长尾收干净。</span><span class="r-param">D*(0.83·0.73^k + 0.17·0.93^k)，左 D=75 / 右 D=57；约 25 帧到位；HUD 十字同弹 114 / 71px，8 帧<br>26.16</span></div>
+        <div class="recipe"><span class="r-idx">R4</span><span class="r-name">逐字母级联淡入</span><span class="r-desc">左对齐两行标题逐字母入场，整层从头漂到尾。</span><span class="r-param">相邻字母错 0.7 帧，单字母 4 帧；整层左移 0.72px/帧<br>31.36</span></div>
+        <div class="recipe"><span class="r-idx">R8</span><span class="r-name">抖动马赛克上字</span><span class="r-desc">米白洗白 → 横向拉丝 → 有序抖动大像素 → 清晰，随后越漂越快。</span><span class="r-param">前 6 帧 2+2+2；清晰后 20 帧走 7px，再 85 帧累计 79px<br>44.36–48.9</span></div>
+        <div class="recipe"><span class="r-idx">R9</span><span class="r-name">色板带字扫场</span><span class="r-desc">青色竖板从右横扫，下一段标题画在板上先到，板撤走才露出新背景。</span><span class="r-param">前沿 x 1872→0 共 11 帧（S 曲线），停 3 帧，再 5 帧离开<br>48.56</span></div>
+        <div class="recipe"><span class="r-idx">R11</span><span class="r-name">色块占位两帧再出字</span><span class="r-desc">人声每到一个词，先弹一个米白实心矩形，随即变成字。</span><span class="r-param">色块 k0、k1；k2 起是字；起点对齐人声误差 -0.2 至 +0.25s<br>62.8–68.4</span></div>
+        <div class="recipe"><span class="r-idx">R13</span><span class="r-name">中线增粗吞屏</span><span class="r-desc">发丝线 4 帧后 20px，第 7 帧撑成 470px 米白块，第 8 帧硬切。</span><span class="r-param">4 帧 → 20px；第 7 帧 470px；第 8 帧切；歌词自己不淡出<br>68.08</span></div>
+        <div class="recipe"><span class="r-idx">R17</span><span class="r-name">过曝定版显影</span><span class="r-desc">硬切进过曝画面，亮度 7 秒落到黑，字靠回落自己显出来。</span><span class="r-param">整版匀速缩小 0.0008/帧；三色线半宽 955-580·0.85^k<br>81.0–88.2</span></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>转场配方</span><em>TRANSITIONS</em></h3>
+      <div class="trans-grid">
+        <div class="trans"><b>2</b><p><strong>异色网点闪</strong>　整帧换黄黑网点加 RGB 偏移，全片仅一次。<em>13.76</em></p></div>
+        <div class="trans"><b>10</b><p><strong>中心光爆叠化</strong>　旧元素变青变淡，原中心爆点，旧层 9 帧后撤掉。<em>23.04</em></p></div>
+        <div class="trans"><b>6</b><p><strong>洗白拉丝抖动</strong>　米白洗、横拉丝、抖动马赛克各 2 帧，暗场进亮场。<em>44.36</em></p></div>
+        <div class="trans"><b>0</b><p><strong>连续漏光硬切</strong>　漏光层跨切点不变，画面直接硬切。<em>53.16</em></p></div>
+        <div class="trans"><b>4</b><p><strong>同心圆匹配</strong>　前镜圆弧与后镜圆环同圆心，后环由粗变细。<em>62.64</em></p></div>
+        <div class="trans"><b>14</b><p><strong>白场开遮幅</strong>　洗到纯白，黑边 128 → 0 加速打开，从影像转版式。<em>73.12</em></p></div>
+        <div class="trans"><b>≈17</b><p><strong>爆光定版</strong>　爆光到顶硬切过曝定版。<em>80.30</em></p></div>
+        <div class="trans"><b>8+6</b><p><strong>虚焦出入</strong>　模糊加重、切、对焦，从广告回到正片。<em>76.76</em></p></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>硬规则与禁忌</span><em>RULES</em></h3>
+      <div class="rules-grid">
+        <div class="rules-col must">
+          <h4>必须</h4>
+          <ul>
+            <li>非广告段只见黑、米白与青灰色阶；红最多一根细线，高饱和撞色只整段出现或闪 2 帧。</li>
+            <li>标题米白 #DFDCD0 不用纯白；不加发光、装饰描边、渐变。</li>
+            <li>主体段 129px 遮幅；开满幅只发生在白场里。</li>
+            <li>大字与小字高度比 ≥ 4 : 1，中间不设第三等级。</li>
+            <li>主标题用指数缓出两端滑开，HUD 标记比字先到位；逐词歌词每个词先有 2 帧色块。</li>
+            <li>字到位后别死停超过约 3 秒：给 0.2–1px/帧漂移或 0.08%/帧缩放；一招只用一两次；快切成簇且总量 ≤ 约 10%。</li>
+          </ul>
+        </div>
+        <div class="rules-col never">
+          <h4>禁止</h4>
+          <ul>
+            <li>弹性回弹和过冲；位移只用指数缓出、加速推出、匀速漂三类。</li>
+            <li>底部字幕条；歌词按词散在版面里，先块后字。</li>
+            <li>相邻两处大字用同一种入场方式。</li>
+            <li>广告撞色泄进主体段；主体段放中文长句。</li>
+            <li>放原片截图、立绘、Logo；鹰角与方舟标志只用占位替代。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3 class="block-title"><span>交付前自检</span><em>CHECKLIST</em></h3>
+      <div class="check-grid">
+        <div class="check">非广告段任取 5 帧，除黑与米白外只见青灰色阶</div>
+        <div class="check">主体段 129px 遮幅，开满幅只发生在白场里</div>
+        <div class="check">大字与小字高度比至少 4 : 1，没有第三级</div>
+        <div class="check">主标题指数缓出两端滑开，HUD 十字比字先到位</div>
+        <div class="check">逐词歌词每个词都先有 2 帧色块</div>
+        <div class="check">至少 3 种上字方式，没有整页淡入淡出当默认</div>
+        <div class="check">到位后文字仍有慢漂或缩放；一跳帧 seek 结果不变</div>
+        <div class="check">短镜头成簇，标题落点前后节奏反差明显；无原片素材</div>
+      </div>
+      <div class="chapter-links">
+        <a class="doc-link" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-huguang-style/SKILL.md" target="_blank" rel="noopener"><b>SKILL.md</b> 主规范</a>
+        <a class="doc-link" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-huguang-style/references/text-motion.md" target="_blank" rel="noopener"><b>text-motion.md</b> 逐帧表与代码</a>
+        <a class="doc-link" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-huguang-style/references/breakdown.md" target="_blank" rel="noopener"><b>breakdown.md</b> 完整拆片</a>
+      </div>
+    </section>
+  </div>
+</section>
+
+<!-- ============================== COMPARE ============================== -->
+<section class="compare" id="compare" data-theme="zhuoran">
+  <div class="wrap">
+    <p class="eyebrow"><span class="sq"></span>WHICH SEASON · 一支片子只选一季</p>
+    <div class="compare-head">
+      <h2>四季对照</h2>
+      <p>要混用时只借一个动效配方，配色和字体仍跟主风格。点任意一列进入该季拆解。</p>
+    </div>
+
+    <div class="board">
+      <a class="board-col col-z" href="#zhuoran">
+        <div class="bc-top"><span class="bc-idx">01</span><span class="bc-date">2023.11.16</span></div>
+        <div class="bc-name">浊燃作战</div>
+        <div class="bc-en">PYROLYSIS</div>
+        <div class="bc-sample"><span class="bs-z">CINDER</span></div>
+        <dl class="bc-spec">
+          <div><dt>底色</dt><dd>黑白灰实拍感</dd></div>
+          <div><dt>强调</dt><dd>正红 #CE080A</dd></div>
+          <div><dt>字</dt><dd>多字体混排</dd></div>
+          <div><dt>动</dt><dd>硬出现 / 切片 / 闪帧</dd></div>
+        </dl>
+        <p class="bc-fit">强态度的歌词片</p>
+        <span class="bc-go">进入拆解 →</span>
+      </a>
+      <a class="board-col col-c" href="#chaoxi">
+        <div class="bc-top"><span class="bc-idx">02</span><span class="bc-date">2024.03.23</span></div>
+        <div class="bc-name">潮曦作战</div>
+        <div class="bc-en">TIDEKEEPER</div>
+        <div class="bc-sample"><i class="bc-lantern"></i><span class="bs-c">TIDE</span></div>
+        <dl class="bc-spec">
+          <div><dt>底色</dt><dd>蓝黑水景</dd></div>
+          <div><dt>强调</dt><dd>提灯黄 #D1C68D</dd></div>
+          <div><dt>字</dt><dd>超细高对比衬线</dd></div>
+          <div><dt>动</dt><dd>错帧飞入 / 错位换版</dd></div>
+        </dl>
+        <p class="bc-fit">氛围叙事接杂志感字版</p>
+        <span class="bc-go">进入拆解 →</span>
+      </a>
+      <a class="board-col col-j" href="#jingzui">
+        <div class="bc-top"><span class="bc-idx">03</span><span class="bc-date">2025.01.31</span></div>
+        <div class="bc-name">净罪作战</div>
+        <div class="bc-en">VERDICT</div>
+        <div class="bc-sample"><span class="bs-j">COST</span></div>
+        <dl class="bc-spec">
+          <div><dt>底色</dt><dd>深灰 #141414</dd></div>
+          <div><dt>强调</dt><dd>警示红 #F8193D</dd></div>
+          <div><dt>字</dt><dd>超窄巨型大写</dd></div>
+          <div><dt>动</dt><dd>减速进 / 漂 / 加速出</dd></div>
+        </dl>
+        <p class="bc-fit">踩点、高压迫感短片</p>
+        <span class="bc-go">进入拆解 →</span>
+      </a>
+      <a class="board-col col-h" href="#huguang">
+        <div class="bc-top"><span class="bc-idx">04</span><span class="bc-date">2025.08.10</span></div>
+        <div class="bc-name">弧光作战</div>
+        <div class="bc-en">ARCLIGHT</div>
+        <div class="bc-sample"><span class="bs-h">LOCK</span><i class="bc-dot"></i></div>
+        <dl class="bc-spec">
+          <div><dt>底色</dt><dd>近黑青灰</dd></div>
+          <div><dt>强调</dt><dd>青灰 #5C9199</dd></div>
+          <div><dt>字</dt><dd>几何无衬线</dd></div>
+          <div><dt>动</dt><dd>指数缓出 / 先块后字</dd></div>
+        </dl>
+        <p class="bc-fit">系统与产品感片头</p>
+        <span class="bc-go">进入拆解 →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== INSTALL ============================== -->
+<section class="install" id="install" data-theme="huguang">
+  <div class="wrap">
+    <p class="eyebrow"><span class="sq"></span>INSTALL / USE · 开源 · MIT</p>
+    <div class="compare-head">
+      <h2>装进你的 Agent</h2>
+      <p>不需要构建，不需要依赖。把四个文件夹复制进 skills 目录，然后用一句话点名一季。</p>
+    </div>
+
+    <div class="install-grid">
+      <div class="install-steps">
+        <div class="step">
+          <span class="step-no">01</span>
+          <div>
+            <h3>克隆仓库</h3>
+            <pre class="code"><span class="c"># 只读 clone，不需要构建</span>
+git clone https://github.com/Avalon2007/arknights-cc-style-skills.git</pre>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-no">02</span>
+          <div>
+            <h3>放进 skills 目录</h3>
+            <pre class="code"><span class="c"># Factory AI</span>
+cp -r arknights-cc-style-skills/arknights-cc-* ~/.factory/skills/
+
+<span class="c"># WorkBuddy</span>
+cp -r arknights-cc-style-skills/arknights-cc-* ~/.workbuddy/skills/
+
+<span class="c"># Claude Code / 其他支持 SKILL.md 的 Agent</span>
+cp -r arknights-cc-style-skills/arknights-cc-* ~/.claude/skills/</pre>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-no">03</span>
+          <div>
+            <h3>点名一季，直接派活</h3>
+            <div class="prompts">
+              <div class="prompt"><p data-prompt>用 arknights-cc-zhuoran-style 给我做一支 24 秒的浊燃风格歌词片头：黑白流体底，歌词红字硬切铺满画面，结尾抽底保字。</p><button type="button" class="copy">COPY</button></div>
+              <div class="prompt"><p data-prompt>用 arknights-cc-chaoxi-style 做一版深海氛围的 30 秒预告：前 10 秒不要字，纯水面与提灯镜头，后半段白色细衬线巨字错帧飞入。</p><button type="button" class="copy">COPY</button></div>
+              <div class="prompt"><p data-prompt>用 arknights-cc-jingzui-style 踩一首 144 BPM 的重型歌，剪 15 秒金句段：红黑窄体大写逐词砸点，至少一个词占满内容区六成高。</p><button type="button" class="copy">COPY</button></div>
+              <div class="prompt"><p data-prompt>用 arknights-cc-huguang-style 给硬件发布做 24 秒片头：近黑底、青灰 HUD、主标题两端滑开，歌词逐词先出色块两帧再出字。</p><button type="button" class="copy">COPY</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="file-panel">
+        <h3 class="label">仓库文件 / 12 DOCS</h3>
+        <div class="files">
+          <a class="file" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-zhuoran-style/SKILL.md" target="_blank" rel="noopener"><code>zhuoran / SKILL.md</code><span>浊燃 · 主规范</span></a>
+          <a class="file" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-zhuoran-style/references/text-motion.md" target="_blank" rel="noopener"><code>zhuoran / text-motion.md</code><span>逐帧表与代码</span></a>
+          <a class="file" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-zhuoran-style/references/breakdown.md" target="_blank" rel="noopener"><code>zhuoran / breakdown.md</code><span>完整拆片</span></a>
+          <a class="file" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-chaoxi-style/SKILL.md" target="_blank" rel="noopener"><code>chaoxi / SKILL.md</code><span>潮曦 · 主规范</span></a>
+          <a class="file" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-chaoxi-style/references/text-motion.md" target="_blank" rel="noopener"><code>chaoxi / text-motion.md</code><span>逐帧表与代码</span></a>
+          <a class="file" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-chaoxi-style/references/breakdown.md" target="_blank" rel="noopener"><code>chaoxi / breakdown.md</code><span>完整拆片</span></a>
+          <a class="file" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-jingzui-style/SKILL.md" target="_blank" rel="noopener"><code>jingzui / SKILL.md</code><span>净罪 · 主规范</span></a>
+          <a class="file" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-jingzui-style/references/text-motion.md" target="_blank" rel="noopener"><code>jingzui / text-motion.md</code><span>逐帧表与代码</span></a>
+          <a class="file" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-jingzui-style/references/breakdown.md" target="_blank" rel="noopener"><code>jingzui / breakdown.md</code><span>完整拆片</span></a>
+          <a class="file" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-huguang-style/SKILL.md" target="_blank" rel="noopener"><code>huguang / SKILL.md</code><span>弧光 · 主规范</span></a>
+          <a class="file" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-huguang-style/references/text-motion.md" target="_blank" rel="noopener"><code>huguang / text-motion.md</code><span>逐帧表与代码</span></a>
+          <a class="file" href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/arknights-cc-huguang-style/references/breakdown.md" target="_blank" rel="noopener"><code>huguang / breakdown.md</code><span>完整拆片</span></a>
+        </div>
+        <div class="repo-box">
+          <span class="label">REPOSITORY</span>
+          <a href="https://github.com/Avalon2007/arknights-cc-style-skills" target="_blank" rel="noopener">github.com/Avalon2007/<br>arknights-cc-style-skills ↗</a>
+          <p>MIT License · 非官方粉丝学习项目 · 不含原片素材、官方徽记或歌词全文。</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="foot-mark">CC<span>/</span>ARCHIVE</div>
+        <p>危机合约 PV 四季文字风格 Skill<br>四支 PV · 四套规则 · 可执行的逐帧手册</p>
+      </div>
+      <div class="foot-cols">
+        <div><span class="label">SEASONS</span><a href="#zhuoran">01 浊燃作战</a><a href="#chaoxi">02 潮曦作战</a><a href="#jingzui">03 净罪作战</a><a href="#huguang">04 弧光作战</a></div>
+        <div><span class="label">INDEX</span><a href="#compare">四季对照</a><a href="#install">安装与使用</a><a href="https://github.com/Avalon2007/arknights-cc-style-skills" target="_blank" rel="noopener">GitHub 仓库 ↗</a><a href="https://github.com/Avalon2007/arknights-cc-style-skills/blob/main/LICENSE" target="_blank" rel="noopener">MIT License ↗</a></div>
+        <div><span class="label">SOURCES</span><a href="https://www.bilibili.com/video/BV12a4y1S7MR/" target="_blank" rel="noopener">#1 BV12a4y1S7MR ↗</a><a href="https://www.bilibili.com/video/BV1tx421k7PP/" target="_blank" rel="noopener">#2 BV1tx421k7PP ↗</a><a href="https://www.bilibili.com/video/BV1znfZYDE8n/" target="_blank" rel="noopener">#3 BV1znfZYDE8n ↗</a><a href="https://www.bilibili.com/video/BV1vAtvzLEdx/" target="_blank" rel="noopener">#4 BV1vAtvzLEdx ↗</a></div>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p>本项目是非官方、非商业的粉丝学习笔记，与鹰角网络（Hypergryph）无关。PV 画面、徽记、标志与歌词版权归鹰角网络及相应权利人所有；本仓库不包含任何原片画面、素材、官方徽记或歌词全文，只记录通过逐帧观察与像素取样得到的参数、配方与手法分析，供学习动态排版与文字动效使用。文中的字体均为开源替代建议，原片字体未经确认。本页演示使用原创占位文字与自绘图形。</p>
+      <div class="foot-bottom"><span>© 2026 Avalon2007 · MIT License</span><span>PLAIN HTML / CSS / JS — NO BUILD STEP</span></div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
