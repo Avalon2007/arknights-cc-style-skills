@@ -5,6 +5,10 @@
 四个 Skill 把每一季 PV 的**配色、字体、版式网格、逐帧文字动效、转场配方、分镜模板和硬规则**写到可以照着复刻的程度：不是“感觉参考”，而是带帧号、带 px 数值、带缓动公式和可复制代码的制作手册。
 
 > 展示页：<https://avalon2007.github.io/arknights-cc-style-skills/>
+>
+> 中国大陆直连（WorkBuddy 托管）：<https://arknights-cc-archive.app.workbuddy.host/?sharecode=QYP4IK5XLC>
+>
+> 页面不依赖任何境外资源：字体全部自托管在 `docs/fonts/`（子集化 woff2，约 0.95 MB），不请求 Google Fonts，CSS / JS 均为本地文件。
 
 ---
 
